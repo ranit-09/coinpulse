@@ -2,8 +2,8 @@ import React from 'react'
 
 const Page = () => {
   return (
-    <div className='text-3xl '>Coinpulse</div>
+    <div>page</div>
   )
 }
 
-export default page
+export default Page;
